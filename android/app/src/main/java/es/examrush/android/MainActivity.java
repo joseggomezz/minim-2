@@ -43,6 +43,7 @@ public class MainActivity extends AppCompatActivity {
             addButton(page, "Tienda", StoreActivity.class);
             addButton(page, "Mi perfil e historial", ProfileActivity.class);
             addButton(page, "Ranking", RankingActivity.class);
+            addButton(page, "Foro", ForumActivity.class);
             var logout = Ui.button(this, "Cerrar sesión");
             logout.setOnClickListener(v -> {
                 SessionStore.clear(this);       // borra el jugador guardado en SharedPreferences
