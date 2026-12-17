@@ -9,9 +9,9 @@ import androidx.appcompat.app.AppCompatActivity;
 /**
  * Menú principal. Enseña unas opciones u otras según si hay sesión guardada
  * (SharedPreferences, ver SessionStore):
- *  - sin sesión: Registro, Login y Ranking
+ *  - sin sesión: Registro, Login, Ranking y Foro
  *  - con sesión: Jugar (el juego de Unity si la app lo lleva; si no, el mapa de niveles), Tienda, Perfil,
- *    Ranking y Cerrar sesión
+ *    Ranking, Foro y Cerrar sesión
  */
 public class MainActivity extends AppCompatActivity {
 
@@ -55,6 +55,7 @@ public class MainActivity extends AppCompatActivity {
             addButton(page, "Registro", RegisterActivity.class);
             addButton(page, "Login", LoginActivity.class);
             addButton(page, "Ranking", RankingActivity.class);
+            addButton(page, "Foro", ForumActivity.class);
         }
         setContentView(page);
     }

@@ -110,7 +110,7 @@ Las rutas de la API están en [docs/API.md](docs/API.md).
   `GET /forum: se pide la lista de mensajes del foro`. El modelo de la respuesta es `MensajeForoTO`.
   Se puede probar desde Swagger.
 - **T1 – Android:** nueva pantalla `ForumActivity`, a la que se entra con el botón **Foro** del menú
-  principal (con la sesión iniciada). Hace la petición `GET forum` con Retrofit (`ApiService.forum()`)
+  principal (con o sin sesión iniciada, como el ranking). Hace la petición `GET forum` con Retrofit (`ApiService.forum()`)
   y enseña cada mensaje con su usuario y su fecha. Mientras carga sale el diálogo de "Conectando…" y,
   si falla la conexión, un aviso.
 
@@ -126,4 +126,4 @@ Las rutas de la API están en [docs/API.md](docs/API.md).
 1. Arrancar el backend (`Main.java`) y abrir <http://localhost:8080/swagger/> → **forum** → *Try it out*.
 2. Para la app en el emulador contra el backend local, cambiar en `ApiClient.java` la `BASE_URL`
    por `http://10.0.2.2:8080/dsaApp/` (por defecto apunta al servidor dsa4).
-3. Iniciar sesión en la app y pulsar **Foro**.
+3. Pulsar **Foro** en el menú de la app (no hace falta iniciar sesión ni tener MariaDB arrancada).
