@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Login</title><link rel="stylesheet" href="css/styles.css"></head>
+<body>
+  <h1>Login</h1>
+  <form id="login" novalidate>
+    <p><label>Email<br><input name="email" type="email" required maxlength="80" autocomplete="email"></label></p>
+    <p><label>Contraseña<br><input name="password" type="password" required maxlength="30" autocomplete="current-password"></label></p>
+    <button type="submit">Entrar</button>
+  </form>
+  <p id="mensaje" role="status"></p>
+  <p><a href="register.html">Registro</a> | <a href="tienda.html">Tienda</a> | <a href="perfil.html">Mi perfil e historial</a> | <a href="index.html">Inicio</a></p>
+  <script src="js/api.js"></script>
+  <script src="js/validaciones.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

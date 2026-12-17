@@ -1,0 +1,171 @@
+/* Exam Rush – estilo común de la web.
+   Solo cambia el aspecto: la estructura HTML de cada página es la misma. */
+
+:root {
+  --azul: #1f3a93;
+  --azul-claro: #e8eeff;
+  --naranja: #f39c12;
+  --texto: #1d2333;
+  --gris: #6b7280;
+  --borde: #d9deea;
+  --ok: #1e8e3e;
+  --error: #c0392b;
+  --radio: 12px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0 auto;
+  max-width: 820px;
+  padding: 32px 20px 48px;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--texto);
+  background: linear-gradient(160deg, #f4f7ff 0%, #fdf6ec 100%) fixed;
+  line-height: 1.5;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 2rem;
+  color: var(--azul);
+  letter-spacing: -0.5px;
+}
+h1::before { content: "📚 "; }
+
+h2 {
+  margin-top: 32px;
+  font-size: 1.25rem;
+  color: var(--azul);
+  border-bottom: 2px solid var(--azul-claro);
+  padding-bottom: 4px;
+}
+
+a { color: var(--azul); font-weight: 600; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Barra de enlaces (los <p> que contienen la navegación) */
+body > p:has(a) {
+  background: #fff;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 10px 16px;
+  box-shadow: 0 2px 6px rgba(31, 58, 147, 0.06);
+}
+
+/* Menú de la página principal */
+body > ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+body > ul li a {
+  display: block;
+  padding: 18px;
+  background: #fff;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(31, 58, 147, 0.06);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+body > ul li a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(31, 58, 147, 0.12);
+  text-decoration: none;
+}
+
+/* Formularios */
+form {
+  background: #fff;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 20px 24px;
+  box-shadow: 0 2px 8px rgba(31, 58, 147, 0.08);
+  max-width: 420px;
+}
+label { font-weight: 600; font-size: 0.95rem; }
+input {
+  width: 100%;
+  margin-top: 4px;
+  padding: 10px 12px;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  font-size: 1rem;
+}
+input:focus { outline: 2px solid var(--azul); border-color: transparent; }
+input.invalido { border-color: var(--error); background: #fff5f4; }
+.error-campo { color: var(--error); font-size: 0.85rem; font-weight: normal; }
+
+button {
+  background: var(--azul);
+  color: #fff;
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+button:hover { background: #162c73; }
+button:disabled { background: #b8c0d6; cursor: not-allowed; }
+li button, td button { padding: 6px 12px; font-size: 0.85rem; }
+
+/* Tabla de la tienda */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: var(--radio);
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(31, 58, 147, 0.08);
+  margin-top: 12px;
+}
+table[border] { border: 0; }
+th, td { padding: 10px 12px; border-bottom: 1px solid var(--borde); text-align: left; }
+th { background: var(--azul); color: #fff; font-weight: 600; }
+tr:last-child td { border-bottom: 0; }
+tr:hover td { background: var(--azul-claro); }
+
+/* Listas de inventario, ranking e historial */
+ol, section ul, body > ul#inventario {
+  background: #fff;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 12px 12px 12px 36px;
+}
+ol li, #inventario li { padding: 6px 0; }
+#inventario { display: block; list-style: disc; }
+
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; background: #fff;
+     border: 1px solid var(--borde); border-radius: var(--radio); padding: 16px; }
+dt { font-weight: 600; color: var(--gris); }
+dd { margin: 0; }
+
+/* Mensajes */
+#mensaje:not(:empty) {
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #fff;
+  border-left: 4px solid var(--naranja);
+}
+#jugador { font-weight: 600; color: var(--azul); }
+
+/* Progreso por niveles (perfil) */
+ul.niveles { list-style: none; padding: 0; display: grid; gap: 8px; }
+ul.niveles li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  background: #fff;
+  border: 1px solid var(--borde);
+  border-left: 6px solid var(--azul);
+  border-radius: var(--radio);
+}
+ul.niveles li.aprobado { border-left-color: var(--ok); }
+ul.niveles li.bloqueado { color: var(--gris); background: #f3f4f6; border-left-color: var(--gris); }
+ul.niveles li span { color: var(--gris); }

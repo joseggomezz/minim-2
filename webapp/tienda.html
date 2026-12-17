@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tienda</title><link rel="stylesheet" href="css/styles.css"></head>
+<body>
+  <h1>Tienda</h1>
+  <p id="jugador"></p>
+  <p><a href="index.html">Inicio</a> | <a href="login.html">Login</a> | <a href="register.html">Registro</a> | <a href="perfil.html">Mi perfil e historial</a> | <a href="ranking.html">Ranking</a> | <a href="#" id="salir">Cerrar sesión</a></p>
+  <h2>Objetos disponibles</h2>
+  <button id="recargar" type="button">Cargar objetos</button>
+  <table border="1"><thead><tr><th>ID</th><th>Objeto</th><th>Descripción</th><th>Ventaja en la partida</th><th>Precio</th><th>Existencias</th><th>Acción</th></tr></thead><tbody id="objetos"></tbody></table>
+  <h2>Comprar</h2><p>Los objetos no dan puntos: te dan una ventaja durante la partida. Usa el botón de cada objeto para comprar una unidad.</p>
+  <h2>Mi inventario</h2><ul id="inventario"></ul>
+  <p id="mensaje" role="status"></p>
+  <script src="js/api.js"></script>
+  <script src="js/tienda.js"></script>
+</body>
+</html>

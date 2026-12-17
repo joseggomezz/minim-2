@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Registro</title><link rel="stylesheet" href="css/styles.css"></head>
+<body>
+  <h1>Registro</h1>
+  <form id="registro" novalidate>
+    <p><label>Nombre<br><input name="nombre" required minlength="2" maxlength="30" autocomplete="nickname"></label></p>
+    <p><label>Email<br><input name="email" type="email" required maxlength="80" autocomplete="email"></label></p>
+    <p><label>Contraseña (6-30 caracteres, con letras y números)<br><input name="password" type="password" minlength="6" maxlength="30" required autocomplete="new-password"></label></p>
+    <p><label>Repetir contraseña<br><input name="password2" type="password" minlength="6" maxlength="30" required autocomplete="new-password"></label></p>
+    <button type="submit">Crear cuenta</button>
+  </form>
+  <p id="mensaje" role="status"></p>
+  <p><a href="login.html">Login</a> | <a href="index.html">Inicio</a></p>
+  <script src="js/api.js"></script>
+  <script src="js/validaciones.js"></script>
+  <script src="js/register.js"></script>
+</body>
+</html>
