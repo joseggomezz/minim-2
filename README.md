@@ -1,7 +1,6 @@
 # Exam Rush – EETAC Edition
 
-Proyecto de grupo de DSA (EETAC). El backend está hecho con **Jersey + Grizzly + Swagger**,
-sin Spring, con las clases y la lógica hechas a mano.
+Proyecto de grupo de DSA (EETAC). El backend está hecho con **Jersey + Grizzly + Swagger**
 
 | Carpeta | Qué hay |
 |---|---|
