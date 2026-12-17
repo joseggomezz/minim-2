@@ -1,10 +1,5 @@
 # Exam Rush – EETAC Edition
 
-> **Segundo mínimo de DSA – Foro de la comunidad (Jose).**
-> Este repositorio es una copia del proyecto del grupo ([tucantas/ExamRush](https://github.com/tucantas/ExamRush))
-> con la funcionalidad del foro añadida. La explicación está en la sección
-> [Segundo mínimo: foro](#segundo-mínimo-foro) al final del README.
-
 Proyecto de grupo de DSA (EETAC). El backend está hecho con **Jersey + Grizzly + Swagger**,
 sin Spring, con las clases y la lógica hechas a mano.
 
