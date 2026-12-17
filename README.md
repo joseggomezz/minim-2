@@ -127,13 +127,3 @@ Las rutas de la API están en [docs/API.md](docs/API.md).
 2. Para la app en el emulador contra el backend local, cambiar en `ApiClient.java` la `BASE_URL`
    por `http://10.0.2.2:8080/dsaApp/` (por defecto apunta al servidor dsa4).
 3. Iniciar sesión en la app y pulsar **Foro**.
-
-### Evidencias
-Capturas en `docs/capturas/`:
-
-**`GET /forum` en Swagger** (código 200 con los mensajes del foro):
-
-![GET /forum en Swagger](docs/capturas/swagger-forum.png)
-
-Pendientes de añadir: `android-foro.png` (pantalla del foro en la app) y `consola-forum.png`
-(mensaje en la consola del servidor).
